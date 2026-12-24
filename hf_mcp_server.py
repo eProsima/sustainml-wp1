@@ -519,7 +519,6 @@ def hf_search_models(
         models_downloads = list(api.list_models(
             pipeline_tag=pipeline_tag,
             sort="downloads",
-            direction=-1,
             limit=third,
             full=True,
             cardData=True,
@@ -528,7 +527,6 @@ def hf_search_models(
         models_likes = list(api.list_models(
             pipeline_tag=pipeline_tag,
             sort="likes",
-            direction=-1,
             limit=third,
             full=True,
             cardData=True,
@@ -538,7 +536,6 @@ def hf_search_models(
             models_fresh = list(api.list_models(
                 pipeline_tag=pipeline_tag,
                 sort="lastModified",
-                direction=-1,
                 limit=third,
                 full=True,
                 cardData=True,
